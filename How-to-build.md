@@ -11,14 +11,19 @@ git lfs install
 ## Clone the Repositories
 ``
 git clone https://github.com/mabelisle/GoogleWiz.git
-git clone https://gitlab.com/mabelisle/googlewiz-apps.git
+git clone https://gitlab.com/mabelisle/GoogleWiz-Apps.git
+``
+## Get a system.img file in the home directory ~/
+``
+TO-DO
 ``
 ## Load the /system image
 ``
+mkdir ~/GoogleWiz/system
 simg2img ~/system.img ~/oreo.img && \
-sudo mount -o loop oreo.img googlewiz/system && \
-sudo chown -R mabelisle:mabelisle ~/googlewiz/system && \
-cd googlewiz/
+sudo mount -o loop oreo.img GoogleWiz/system && \
+sudo chown -R mabelisle:mabelisle ~/GoogleWiz/system && \
+cd GoogleWiz/
 ``
 ## Execute the script
 ``
@@ -30,5 +35,5 @@ zip -r ~/googlewiz_oreo_vXX.zip . -x *.git* androidfiles/\* makeoreorom.sh READM
 ``
 ## Unmount the /system image
 ``
-sudo umount ~/googlewiz/system && cd ~/ && rm ~/oreo.img
+sudo umount ~/GoogleWiz/system && cd ~/ && rm ~/oreo.img
 ``
