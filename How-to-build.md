@@ -18,7 +18,7 @@ git clone https://gitlab.com/mabelisle/GoogleWiz-Apps.git
 TO-DO
 ```
 ## Load the /system image
-````
+```
 mkdir ~/GoogleWiz/system
 simg2img ~/system.img ~/oreo.img && \
 sudo mount -o loop oreo.img GoogleWiz/system && \
