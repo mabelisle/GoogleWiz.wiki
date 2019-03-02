@@ -21,9 +21,9 @@ TO-DO
 ```
 mkdir ~/GoogleWiz/system
 simg2img ~/system.img ~/oreo.img && \
-sudo mount -o loop oreo.img GoogleWiz/system && \
+sudo mount -o loop oreo.img ~/GoogleWiz/system && \
 sudo chown -R mabelisle:mabelisle ~/GoogleWiz/system && \
-cd GoogleWiz/
+cd ~/GoogleWiz/
 ```
 ## Execute the script
 ```
