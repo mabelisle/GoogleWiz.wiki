@@ -14,9 +14,10 @@ git clone https://github.com/mabelisle/GoogleWiz.git
 git clone https://gitlab.com/mabelisle/GoogleWiz-Apps.git
 ```
 ## Get a system.img file in the home directory ~/
-[https://www.sammobile.com/firmwares/galaxy-s8/SM-G950F/](https://www.sammobile.com/firmwares/galaxy-s8/SM-G950F/)
-Extract AP_G950FXX..tar.md5
-Extract system.img.lz4 and copy system.img to ~/
+### Download any region from:
+[https://www.sammobile.com/firmwares/galaxy-s8/SM-G950F](https://www.sammobile.com/firmwares/galaxy-s8/SM-G950F)
+### Extract AP_G950FXX..tar.md5
+### Extract system.img.lz4 and copy system.img to ~/
 
 ## Load the /system image
 ```
