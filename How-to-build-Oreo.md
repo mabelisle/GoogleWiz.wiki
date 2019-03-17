@@ -24,7 +24,7 @@ Extract system.img.lz4 and copy system.img to ~/
 ## Load the /system image
 ```
 mkdir ~/GoogleWiz/system
-simg2img ~/system.img ~/oreo.img && \
+simg2img ~/system-oreo.img ~/oreo.img && \
 sudo mount -o loop oreo.img ~/GoogleWiz/system && \
 sudo chown -R mabelisle:mabelisle ~/GoogleWiz/system && \
 cd ~/GoogleWiz/
