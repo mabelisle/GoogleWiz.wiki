@@ -35,7 +35,7 @@ cd ~/GoogleWiz/
 ```
 ## Create the ZIP file
 ```
-zip -r ~/googlewiz_pie_vXX.zip . -x *.git* androidfiles/\* makeoreorom.sh README.md img/\* .gitignore .gitattributes
+zip -r ~/googlewiz_pie_vXX.zip . -x *.git* additions/\* makeoreorom.sh README.md img/\* .gitignore .gitattributes
 ```
 ## Unmount the /system image
 ```
