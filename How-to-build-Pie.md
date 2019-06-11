@@ -25,6 +25,7 @@ Extract system.img.lz4 and copy system.img to ~/ and rename system-pie.img
 ```
 mkdir ~/GoogleWiz/system
 simg2img ~/system-pie.img ~/pie.img && \
+sleep 1 && \
 sudo mount -o loop pie.img ~/GoogleWiz/system && \
 sudo chown -R mabelisle:mabelisle ~/GoogleWiz/system && \
 cd ~/GoogleWiz/
