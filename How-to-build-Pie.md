@@ -31,7 +31,7 @@ cd ~/GoogleWiz/
 ```
 ## Execute the script
 ```
-./makeoreorom.sh
+./makerom.sh
 ```
 ## Create the ZIP file
 ```
